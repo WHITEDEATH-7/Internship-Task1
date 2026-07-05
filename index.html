@@ -3,13 +3,34 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Full-Stack Developer portfolio — building fast, scalable web applications." />
-  <title>Dev Portfolio</title>
+  <title>Tushar Jadav | Senior Frontend Engineer & UI/UX Designer</title>
+  
+  <!-- SEO & Social Meta Tags -->
+  <meta name="description" content="Portfolio of Tushar Jadav, Senior Frontend Engineer & UI/UX Designer. Specialized in responsive design, high-performance APIs, and cloud deployments." />
+  <meta name="keywords" content="Frontend Engineer, UI/UX Designer, AWS, CloudFront, S3, React, Node.js, JavaScript, Portfolio" />
+  <meta name="author" content="Tushar Jadav" />
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://d123.cloudfront.net" />
+  <meta property="og:title" content="Tushar Jadav | Senior Frontend Engineer & UI/UX Designer" />
+  <meta property="og:description" content="Portfolio of Tushar Jadav, demonstrating cloud hosting, high-performance frontend engineering, and clean UI/UX design." />
+  <meta property="og:image" content="assets/images/a6bc376eef6e375ad79854d1b1fb624d.png" />
 
-  <!-- Google Fonts -->
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://d123.cloudfront.net" />
+  <meta property="twitter:title" content="Tushar Jadav | Senior Frontend Engineer & UI/UX Designer" />
+  <meta property="twitter:description" content="Portfolio of Tushar Jadav, demonstrating cloud hosting, high-performance frontend engineering, and clean UI/UX design." />
+  <meta property="twitter:image" content="assets/images/a6bc376eef6e375ad79854d1b1fb624d.png" />
+
+  <!-- Emoji Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>">
+
+  <!-- Google Fonts - Preloading Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
 
   <!-- Font Awesome -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
@@ -18,213 +39,300 @@
 </head>
 <body>
 
-  <!-- NAV -->
+  <!-- Accessibility Skip Link -->
+  <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+  <!-- NAVIGATION -->
   <header class="nav-bar">
-    <a href="#hero" class="logo">TJ<span class="logo-dot">.</span></a>
+    <a href="#hero" class="logo" aria-label="Tushar Jadav Home Page">TJ<span class="logo-dot">.</span></a>
     <nav aria-label="Primary navigation">
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+    <button class="nav-toggle" aria-label="Toggle Navigation Menu" aria-expanded="false">
       <i class="fa-solid fa-bars" aria-hidden="true"></i>
     </button>
   </header>
 
-  <!-- HERO -->
-  <section id="hero" class="hero">
-    <div class="hero-grid">
-      <div class="hero-text">
-        <p class="hero-eyebrow"><span class="status-dot" aria-hidden="true"></span> Open to opportunities</p>
-        <h1>
-          I build things<br />
-          <span class="hero-accent">for the web.</span>
-        </h1>
-        <p class="hero-sub">
-          Full-stack developer focused on performance, clean architecture,
-          and shipping products that actually work.
-        </p>
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">See my work</a>
-          <a href="#contact" class="btn btn-ghost">Get in touch</a>
-        </div>
-      </div>
-      <div class="hero-code" aria-hidden="true">
-        <div class="code-window">
-          <div class="code-titlebar">
-            <span class="dot dot-red"></span>
-            <span class="dot dot-yellow"></span>
-            <span class="dot dot-green"></span>
-            <span class="code-filename">portfolio.js</span>
+  <main id="main-content">
+    
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero fade-in-element">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <p class="hero-eyebrow" aria-label="Current Work Status"><span class="status-dot" aria-hidden="true"></span> Open to new opportunities</p>
+          <h1>
+            Crafting Premium<br />
+            Digital Experiences <span class="hero-accent">for the Web.</span>
+          </h1>
+          <p class="hero-sub">
+            Senior Frontend Engineer & UI/UX Designer specializing in building performant, accessible, and clean digital solutions. Focused on bridge-building between solid systems design and seamless interfaces.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" aria-label="View Projects">See my work</a>
+            <a href="#contact" class="btn btn-ghost" aria-label="Navigate to Contact Information">Get in touch</a>
           </div>
-          <pre class="code-body"><code><span class="ct">const</span> <span class="cv">developer</span> = {
-  <span class="ck">name</span>: <span class="cs">"TJ Max"</span>,
+        </div>
+        <div class="hero-code" aria-hidden="true">
+          <div class="code-window">
+            <div class="code-titlebar">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+              <span class="code-filename">engineer.js</span>
+            </div>
+            <pre class="code-body"><code><span class="ct">const</span> <span class="cv">developer</span> = {
+  <span class="ck">name</span>: <span class="cs">"Tushar Jadav"</span>,
+  <span class="ck">role</span>: <span class="cs">"Frontend & UI/UX"</span>,
   <span class="ck">stack</span>: [
-    <span class="cs">"React"</span>, <span class="cs">"Node.js"</span>,
-    <span class="cs">"AWS"</span>, <span class="cs">"PostgreSQL"</span>
+    <span class="cs">"React"</span>, <span class="cs">"JavaScript"</span>,
+    <span class="cs">"Node.js"</span>, <span class="cs">"AWS"</span>
   ],
-  <span class="ck">status</span>: <span class="cs">"building"</span>,
-  <span class="ck">ship</span>: () =&gt; <span class="cs">"daily"</span>
+  <span class="ck">philosophy</span>: <span class="cs">"Clean code & robust UX"</span>
 };</code></pre>
-        </div>
-      </div>
-    </div>
-    <div class="hero-scroll" aria-hidden="true">
-      <span>scroll</span>
-      <i class="fa-solid fa-arrow-down"></i>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about" class="about section">
-    <div class="container">
-      <div class="about-grid">
-        <div class="about-left">
-          <p class="section-label">// about</p>
-          <h2 class="section-title">Developer by craft,<br />engineer by thinking.</h2>
-        </div>
-        <div class="about-right">
-          <p>
-            I'm a full-stack developer who cares deeply about how software is
-            built — not just that it works, but that it's maintainable, fast,
-            and built on solid fundamentals.
-          </p>
-          <p>
-            Right now I'm deepening my cloud skills — hosting, deployment
-            pipelines, and infrastructure — because I believe developers who
-            understand their stack end-to-end ship better products.
-          </p>
-          <div class="skills-grid">
-            <div class="skill-group">
-              <p class="skill-label">Frontend</p>
-              <p>HTML · CSS · JavaScript · React</p>
-            </div>
-            <div class="skill-group">
-              <p class="skill-label">Backend</p>
-              <p>Node.js · Express · REST APIs</p>
-            </div>
-            <div class="skill-group">
-              <p class="skill-label">Cloud</p>
-              <p>AWS S3 · CloudFront · IAM</p>
-            </div>
-            <div class="skill-group">
-              <p class="skill-label">Tools</p>
-              <p>Git · GitHub · VS Code · CLI</p>
-            </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects" class="projects section">
-    <div class="container">
-      <p class="section-label">// projects</p>
-      <h2 class="section-title">Things I've built.</h2>
-      <div class="projects-grid">
-
-        <!-- Card 1 -->
-        <article class="project-card">
-          <div class="card-top">
-            <div class="card-icon"><i class="fa-solid fa-cloud" aria-hidden="true"></i></div>
-            <div class="card-links">
-              <a href="#" aria-label="GitHub repository for Static Portfolio"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
-              <a href="#" aria-label="Live demo for Static Portfolio"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-            </div>
-          </div>
-          <h3>Static Portfolio on AWS</h3>
-          <p>
-            This portfolio — hosted on S3, served globally through CloudFront,
-            secured with HTTPS. Zero servers, near-zero cost, global edge delivery.
-          </p>
-          <div class="card-tags">
-            <span>AWS S3</span>
-            <span>CloudFront</span>
-            <span>HTML/CSS</span>
-          </div>
-        </article>
-
-        <!-- Card 2 -->
-        <article class="project-card">
-          <div class="card-top">
-            <div class="card-icon"><i class="fa-solid fa-list-check" aria-hidden="true"></i></div>
-            <div class="card-links">
-              <a href="#" aria-label="GitHub repository for Task Manager"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
-              <a href="#" aria-label="Live demo for Task Manager"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-            </div>
-          </div>
-          <h3>Task Manager API</h3>
-          <p>
-            RESTful API with authentication, task CRUD, and priority queuing.
-            Built with Node.js and Express, persisted with PostgreSQL.
-          </p>
-          <div class="card-tags">
-            <span>Node.js</span>
-            <span>PostgreSQL</span>
-            <span>REST</span>
-          </div>
-        </article>
-
-        <!-- Card 3 -->
-        <article class="project-card">
-          <div class="card-top">
-            <div class="card-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
-            <div class="card-links">
-              <a href="#" aria-label="GitHub repository for Dashboard UI"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
-              <a href="#" aria-label="Live demo for Dashboard UI"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
-            </div>
-          </div>
-          <h3>Analytics Dashboard</h3>
-          <p>
-            React dashboard consuming a live REST API, with real-time chart
-            updates, date filtering, and a responsive data-table layout.
-          </p>
-          <div class="card-tags">
-            <span>React</span>
-            <span>Chart.js</span>
-            <span>API</span>
-          </div>
-        </article>
-
+      <div class="hero-scroll" aria-hidden="true">
+        <span>scroll down</span>
+        <i class="fa-solid fa-arrow-down"></i>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CONTACT -->
-  <section id="contact" class="contact section">
-    <div class="container contact-inner">
-      <p class="section-label">// contact</p>
-      <h2 class="section-title">Let's work together.</h2>
-      <p class="contact-sub">
-        I'm currently open to freelance projects and full-time roles.
-        If you have something in mind, reach out.
-      </p>
-      <a href="mailto:tushar.jadav575@gmail.com" class="btn btn-primary btn-lg">
-        <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
-        Send me an email
-      </a>
-      <div class="social-links">
-        <a href="https://github.com/WHITEDEATH-7" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
-          <i class="fa-brands fa-github" aria-hidden="true"></i>
-        </a>
-        <a href="https://linkedin.com/tusharjadav" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
-          <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
-        </a>
-        <a href="https://twitter.com/tusharjadav4u" target="_blank" rel="noopener noreferrer" aria-label="Twitter profile">
-          <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
-        </a>
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about section fade-in-element">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-left">
+            <p class="section-label">// background</p>
+            <h2 class="section-title">Developer by craft,<br />designer by details.</h2>
+            
+            <!-- Professional Highlight Card -->
+            <div class="highlight-card">
+              <div class="highlight-icon">
+                <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+              </div>
+              <div class="highlight-content">
+                <h3>Education & Focus</h3>
+                <p>Cloud Computing, DevOps, and Modern System Architectures.</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-right">
+            <p>
+              I am a dedicated frontend engineer who values how software is built. To me, code must be maintainable, performant, and accessible. I love closing the loop between design systems and semantic development.
+            </p>
+            <p>
+              Currently, I am expanding my skills to cloud infrastructures (AWS S3, CloudFront, and IAM security policies) because full-stack autonomy and high-performance delivery pipelines result in superior products.
+            </p>
+          </div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="skills section fade-in-element">
+      <div class="container">
+        <p class="section-label">// core competencies</p>
+        <h2 class="section-title">Skills & Technologies</h2>
+        <div class="skills-grid-new">
+          <div class="skill-card-new">
+            <i class="fa-brands fa-html5 skill-icon-new" style="color: #e34c26;" aria-hidden="true"></i>
+            <h3>HTML5</h3>
+            <p>Semantic structuring & accessibility standards</p>
+          </div>
+          <div class="skill-card-new">
+            <i class="fa-brands fa-css3-alt skill-icon-new" style="color: #264de4;" aria-hidden="true"></i>
+            <h3>CSS3</h3>
+            <p>Modern responsive layouts & CSS variables</p>
+          </div>
+          <div class="skill-card-new">
+            <i class="fa-brands fa-square-js skill-icon-new" style="color: #f0db4f;" aria-hidden="true"></i>
+            <h3>JavaScript</h3>
+            <p>ES6+, DOM manipulation & Async programming</p>
+          </div>
+          <div class="skill-card-new">
+            <i class="fa-brands fa-react skill-icon-new" style="color: #61dbfb;" aria-hidden="true"></i>
+            <h3>React</h3>
+            <p>Component architecture, Hooks & State Management</p>
+          </div>
+          <div class="skill-card-new">
+            <i class="fa-brands fa-node-js skill-icon-new" style="color: #3c873a;" aria-hidden="true"></i>
+            <h3>Node.js</h3>
+            <p>REST APIs & backend execution environments</p>
+          </div>
+          <div class="skill-card-new">
+            <i class="fa-brands fa-git-alt skill-icon-new" style="color: #f1502f;" aria-hidden="true"></i>
+            <h3>Git</h3>
+            <p>Version control workflow & branch management</p>
+          </div>
+          <div class="skill-card-new">
+            <i class="fa-brands fa-github skill-icon-new" style="color: #ffffff;" aria-hidden="true"></i>
+            <h3>GitHub</h3>
+            <p>Collaborative reviews & automated repositories</p>
+          </div>
+          <div class="skill-card-new">
+            <i class="fa-brands fa-aws skill-icon-new" style="color: #ff9900;" aria-hidden="true"></i>
+            <h3>AWS</h3>
+            <p>Static hosting, CloudFront CDNs & OAC permissions</p>
+          </div>
+          <div class="skill-card-new">
+            <i class="fa-solid fa-mobile-screen skill-icon-new" style="color: #a855f7;" aria-hidden="true"></i>
+            <h3>Responsive Design</h3>
+            <p>Fluid grids, flexible images & viewport optimization</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects section fade-in-element">
+      <div class="container">
+        <p class="section-label">// portfolio projects</p>
+        <h2 class="section-title">Things I've built.</h2>
+        <div class="projects-grid">
+
+          <!-- Card 1 -->
+          <article class="project-card">
+            <div class="card-top">
+              <div class="card-icon"><i class="fa-solid fa-cloud" aria-hidden="true"></i></div>
+              <div class="card-links">
+                <a href="https://github.com/WHITEDEATH-7/portfolio" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository for Static Portfolio on AWS"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                <a href="https://d123.cloudfront.net" target="_blank" rel="noopener noreferrer" aria-label="Live demo for Static Portfolio on AWS"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+              </div>
+            </div>
+            <h3>Static Portfolio on AWS</h3>
+            <p>
+              This professional portfolio website. Hosted on a secure S3 bucket and distributed globally using AWS CloudFront CDN. Locked down with Origin Access Control (OAC) to route all requests via HTTPS securely.
+            </p>
+            <div class="card-tags">
+              <span>AWS S3</span>
+              <span>CloudFront</span>
+              <span>OAC</span>
+              <span>HTML5/CSS3</span>
+            </div>
+            <div class="card-actions-new">
+              <a href="https://github.com/WHITEDEATH-7/portfolio" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm" aria-label="View Code on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+              <a href="https://d123.cloudfront.net" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" aria-label="View Live Site"><i class="fa-solid fa-globe" aria-hidden="true"></i> Live Demo</a>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="project-card">
+            <div class="card-top">
+              <div class="card-icon"><i class="fa-solid fa-list-check" aria-hidden="true"></i></div>
+              <div class="card-links">
+                <a href="https://github.com/WHITEDEATH-7/task-manager-api" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository for Task Manager API"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Live demo for Task Manager API"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+              </div>
+            </div>
+            <h3>Task Manager API</h3>
+            <p>
+              Robust RESTful backend API offering JWT authentication, role management, and full CRUD operations for tasks. Handles concurrent priority queues and integrates deep log instrumentation for DevOps debugging.
+            </p>
+            <div class="card-tags">
+              <span>Node.js</span>
+              <span>Express</span>
+              <span>PostgreSQL</span>
+              <span>JWT</span>
+            </div>
+            <div class="card-actions-new">
+              <a href="https://github.com/WHITEDEATH-7/task-manager-api" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm" aria-label="View Code on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" aria-label="View Live Site"><i class="fa-solid fa-globe" aria-hidden="true"></i> Live Demo</a>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="project-card">
+            <div class="card-top">
+              <div class="card-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
+              <div class="card-links">
+                <a href="https://github.com/WHITEDEATH-7/analytics-dashboard" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository for Analytics Dashboard"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+                <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Live demo for Analytics Dashboard"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+              </div>
+            </div>
+            <h3>Analytics Dashboard</h3>
+            <p>
+              High-performance React dashboard featuring beautiful custom visualization elements, dark mode theme configuration, and real-time state synchronization via RESTful webhook feeds.
+            </p>
+            <div class="card-tags">
+              <span>React</span>
+              <span>Chart.js</span>
+              <span>CSS Variables</span>
+              <span>REST</span>
+            </div>
+            <div class="card-actions-new">
+              <a href="https://github.com/WHITEDEATH-7/analytics-dashboard" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm" aria-label="View Code on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i> Code</a>
+              <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" aria-label="View Live Site"><i class="fa-solid fa-globe" aria-hidden="true"></i> Live Demo</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact section fade-in-element">
+      <div class="container contact-inner">
+        <p class="section-label">// contact</p>
+        <h2 class="section-title">Let's work together.</h2>
+        <p class="contact-sub">
+          I'm currently seeking new full-time engineering and design opportunities. Let's create something modern, accessible, and fast.
+        </p>
+
+        <!-- Modern Frontend Contact Form -->
+        <form class="contact-form" aria-label="Contact Form" onsubmit="event.preventDefault(); alert('Form submitted successfully!');">
+          <div class="form-group-new">
+            <label for="form-name">Name</label>
+            <input type="text" id="form-name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group-new">
+            <label for="form-email">Email</label>
+            <input type="email" id="form-email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group-new">
+            <label for="form-message">Message</label>
+            <textarea id="form-message" rows="5" placeholder="Let's build something awesome..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+        </form>
+
+        <div class="contact-divider" aria-hidden="true"><span>or email directly</span></div>
+
+        <a href="mailto:tushar.jadav575@gmail.com" class="btn btn-ghost btn-lg" aria-label="Send direct email to Tushar Jadav">
+          <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+          tushar.jadav575@gmail.com
+        </a>
+
+        <div class="social-links">
+          <a href="https://github.com/WHITEDEATH-7" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+            <i class="fa-brands fa-github" aria-hidden="true"></i>
+          </a>
+          <a href="https://linkedin.com/tusharjadav" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+            <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+          </a>
+          <a href="https://twitter.com/tusharjadav4u" target="_blank" rel="noopener noreferrer" aria-label="Twitter profile">
+            <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
 
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container footer-inner">
       <p class="footer-logo">TJ<span class="logo-dot">.</span></p>
-      <p class="footer-copy">Designed &amp; built by TJ · Hosted on AWS S3 + CloudFront</p>
+      <p class="footer-copy">&copy; 2026 Tushar Jadav. Hosted securely on AWS S3 + CloudFront.</p>
+      <a href="#hero" class="back-to-top" aria-label="Back to Top of Page">
+        <i class="fa-solid fa-circle-arrow-up" aria-hidden="true"></i>
+        <span>Back to Top</span>
+      </a>
     </div>
   </footer>
 

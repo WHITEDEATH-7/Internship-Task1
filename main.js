@@ -23,7 +23,7 @@ document.querySelectorAll('.nav-links a').forEach(link => {
 const sections = document.querySelectorAll('section[id]');
 const navLinks = document.querySelectorAll('.nav-links a');
 
-const observer = new IntersectionObserver(entries => {
+const activeObserver = new IntersectionObserver(entries => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
       navLinks.forEach(a => a.classList.remove('active'));
@@ -33,4 +33,22 @@ const observer = new IntersectionObserver(entries => {
   });
 }, { threshold: 0.45 });
 
-sections.forEach(s => observer.observe(s));
+sections.forEach(s => activeObserver.observe(s));
+
+// Fade-in animations on scroll using Intersection Observer
+const animationElements = document.querySelectorAll('.fade-in-element');
+
+const animationObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('appear');
+      // Unobserve once animated to make it permanent and smooth
+      animationObserver.unobserve(entry.target);
+    }
+  });
+}, {
+  threshold: 0.15,
+  rootMargin: '0px 0px -50px 0px' // triggers slightly before entering the viewport fully
+});
+
+animationElements.forEach(el => animationObserver.observe(el));
